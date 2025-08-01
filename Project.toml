@@ -1,0 +1,31 @@
+name = "SSJ"
+uuid = "95d22475-cdc3-45af-89b2-01874ec94e8c"
+authors = ["Samuel Ross <mail@samueleross.com> and contributors"]
+version = "1.0.0-DEV"
+
+[deps]
+Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
+InteractiveUtils = "b77e0a4c-d291-57a0-90e8-8db25a27a240"
+Interpolations = "a98d9a8b-a2ab-59e6-89dd-64a1c18fca59"
+JSOSolvers = "10dff2fc-5484-5881-a0e0-c90441020f8a"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+LsqFit = "2fda8390-95c7-5789-9bda-21331edee243"
+NLsolve = "2774e3e8-f4cf-5e23-947b-6d7e65073b56"
+OMEinsum = "ebe7aa44-baf0-506c-a96f-8464559b3922"
+Optim = "429524aa-4258-5aef-a3af-852621145aeb"
+OrderedCollections = "bac558e1-5e72-5ebc-8fee-abe8a469f55d"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+Ranges = "eb7db99b-64ae-4b81-85c2-3439b6569b78"
+Roots = "f2b01f46-fcfa-551c-844a-d8ac1e96c665"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[compat]
+julia = "1.73"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
